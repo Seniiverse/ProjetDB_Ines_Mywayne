@@ -1,3 +1,14 @@
 XTI107 Bases de données 1 Modélisation MCD CTF
-Pays (code_pays, nom_pays
-Domaine 
+PAYS (code_pays, nom_pays)
+DOMAINE (nom_domaine, description_domaine)
+PARTICIPANT (id_participant, pseudo, email, mdp_hash, date_inscription, code_pays)
+ORGANISATEUR (id_participant)
+JOUEUR (id_participant, id_equipe, date_adhesion)
+EQUIPE (id_equipe, nom_equipe, date_creation, id_capitaine)
+EVENEMENT (id_evenement, nom_evenement, description_evenement, debut, fin, id_organisateur)
+EPREUVE (id_epreuve, titre, enonce, difficulte, points, flag_hash, id_evenement, nom_domaine, id_concepteur)
+INDICE (id_indice, texte_indice, cout, id_epreuve)
+PIECE_JOINTE (id_piece, nom_fichier, url, id_epreuve)
+INSCRIPTION (id_equipe, id_evenement, date_inscription, id_disqualifieur, date_disqualification, motif)
+SOUMISSION (id_soumission, date_heure_soumission, flag_propose, est_valide, id_joueur, id_epreuve, id_equipe)
+DEBLOQUER(id_equipe, id_indice, date_deblocage)
